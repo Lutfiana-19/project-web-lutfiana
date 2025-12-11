@@ -1,0 +1,34 @@
+/* assets/css/style.css */
+
+section {
+    padding: 60px 0;
+}
+
+#beranda {
+    background: url('https://source.unsplash.com/random/1600x900/?nature,water') no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+
+#beranda::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+#beranda .container {
+    position: relative;
+    z-index: 2;
+}
+
+.navbar {
+    transition: background-color 0.3s ease-in-out;
+}
+
+.navbar.scrolled {
+    background-color: rgba(44, 62, 80, 0.9) !important;
+}

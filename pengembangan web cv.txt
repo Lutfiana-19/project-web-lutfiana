@@ -1,0 +1,83 @@
+Prompt Rancangan Pengembangan Web CV
+Tujuan: Minta Gemini untuk membuat implementasi kode fungsional dan terstruktur (HTML/Bootstrap, CSS kustom, JavaScript, dan skrip PHP placeholder) untuk proyek CV profesional satu halaman yang menyertakan sistem blog sederhana berbasis file JSON statis.
+
+1. Struktur Proyek dan HTML Dasar
+Buatlah kode untuk struktur file dan folder yang disarankan.
+
+HTML: Sediakan kode HTML lengkap untuk tiga halaman utama:
+
+
+index.html: Struktur utama CV, menggunakan Bootstrap 5 untuk responsivitas dan mengandung bagian Profil, Pendidikan, Skill, dan Daftar Project. Gunakan desain single-page scrolling atau navigasi tab yang mulus.
+
+
+
+
+admin.html: Struktur halaman Admin yang dilindungi kata sandi sederhana (di awal) dan berisi formulir untuk Judul Artikel dan textarea dengan id="article-content" untuk integrasi TinyMCE.
+
+
+articles.html: Struktur halaman daftar artikel yang akan memuat konten blog dari file statis.
+
+
+
+2. Implementasi Fungsionalitas Admin (Artikel ke JSON)
+Fokus pada integrasi TinyMCE dan penyimpanan data artikel secara statis.
+
+
+TinyMCE: Sediakan kode JavaScript lengkap untuk inisialisasi editor TinyMCE pada textarea di admin.html menggunakan API key yang telah diberikan: do3ct0n0shdgxooykhzn6k8gyfo3rjw92nyjzzc50t5fd2xv.
+
+JavaScript (admin.js): Buatkan kode JavaScript (pseudocode dapat diterima, tetapi diutamakan kode fungsional yang jelas) pada admin.js yang:
+
+Mendengarkan event submit pada formulir artikel.
+
+Mengambil Judul dan Konten HTML dari TinyMCE.
+
+Mengirimkan data artikel (JSON string: {id, title, content, date}) ke skrip sisi server melalui fetch API (POST request).
+
+Skrip PHP (Placeholder): Sediakan pseudocode PHP untuk file save_article.php yang diasumsikan berada di server. Skrip ini harus:
+
+Menerima data JSON dari POST body.
+
+Membaca array artikel yang sudah ada dari file data/articles.json.
+
+Menambahkan artikel baru ke dalam array.
+
+
+Menulis kembali array yang diperbarui ke file data/articles.json.
+
+3. Implementasi Fungsionalitas Pengguna (Tampilan Artikel)
+Fokus pada pengambilan dan rendering data statis.
+
+JavaScript (articles.js): Buatkan kode JavaScript pada articles.js yang:
+
+Menggunakan fetch API untuk mengambil konten dari file data/articles.json.
+
+
+Melakukan looping melalui array artikel yang diambil.
+
+Menghasilkan struktur HTML Bootstrap (seperti card) di articles.html untuk menampilkan judul, tanggal, dan ringkasan (substring) dari setiap artikel.
+
+Sediakan fungsi sederhana untuk menampilkan placeholder detail artikel saat tombol "Baca Selengkapnya" diklik.
+
+4. Fungsionalitas Kontak ke Email
+
+Skrip PHP (Kontak): Sediakan pseudocode PHP yang jelas dan sederhana untuk skrip contact-handler.php yang akan memproses formulir kontak dari index.html. Skrip ini harus mencakup:
+
+Pengambilan data POST.
+
+Validasi dasar.
+
+Penggunaan fungsi mail() atau struktur PHP Mailer untuk mengirim email ke alamat tujuan (asumsi).
+
+
+Redirect pengguna kembali ke index.html dengan pesan status (success/error).
+
+Catatan Penting untuk Gemini:
+
+
+Tanpa Database: Semua fungsionalitas CRUD (Create/Read) artikel harus berbasis file statis JSON/Teks.
+
+
+Minimalis: Gunakan gaya CSS kustom minimalis dan modern untuk melengkapi Bootstrap.
+
+
+Gunakan komentar yang jelas (//) untuk membedakan antara kode JavaScript dan Pseudocode PHP.
