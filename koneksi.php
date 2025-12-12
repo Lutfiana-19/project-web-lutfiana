@@ -2,7 +2,7 @@
 $servername = "localhost";
 $username = "root"; // Default XAMPP username
 $password = "";     // Default XAMPP password is empty
-$dbname = "cv_lutfiana_db"; // You need to create this database
+$dbname = "psas_db"; // You need to create this database
 
 // Create connection
 $conn = new mysqli($servername, $username, $password, $dbname);
