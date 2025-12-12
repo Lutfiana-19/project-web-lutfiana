@@ -62,7 +62,7 @@ if (isset($_SESSION['loggedin']) && $_SESSION['loggedin'] === true && $_SESSION[
 </head>
 <body>
     <div class="login-container">
-        <h2>Login Admin</h2>
+        <h2>Login User</h2>
         <?php
         if (isset($_SESSION['login_error'])) {
             echo '<p class="error-message">' . $_SESSION['login_error'] . '</p>';
